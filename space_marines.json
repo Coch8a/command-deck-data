@@ -95,5 +95,172 @@
       "target": "A friendly, unengaged Adeptus Astartes Infantry or Mounted unit within 8 inches of that enemy unit.",
       "effect": "That unit can make a Normal move of up to D6 inches."
     }
+  ],
+  "detachments": [
+    {
+      "name": "Gladius Task Force",
+      "dp": 3,
+      "disposition": "Priority Assets",
+      "rules": [
+        {
+          "name": "Codex Discipline",
+          "category": "Gladius Task Force",
+          "timing": "Once per battle, additional doctrine selection",
+          "summary": "The Gladius Task Force can choose one Combat Doctrine for an additional use during the battle.",
+          "details": "This is one extra doctrine selection in total, not one extra use of each doctrine."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Armour of Contempt",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Reduce the Armour Penetration of incoming attacks.",
+          "when": "Opponent’s Shooting phase or either Fight phase, when an enemy unit selects one of your units as a target.",
+          "target": "That friendly Adeptus Astartes unit.",
+          "effect": "Worsen the Armour Penetration of attacks made by the targeting enemy unit against your unit by 1 until that enemy unit finishes its attacks."
+        },
+        {
+          "name": "A Worthy Death",
+          "cp": 1,
+          "phase": "Fight",
+          "summary": "Models destroyed before fighting may remain long enough to fight.",
+          "when": "Either Fight phase, when an enemy unit selects one of your units as a target.",
+          "target": "That friendly Adeptus Astartes unit.",
+          "effect": "For each model destroyed before its unit has fought this phase, roll a D6. On 4+, leave that model on the battlefield until its unit fights or the phase ends, whichever comes first, then remove it."
+        },
+        {
+          "name": "Might of Angels",
+          "cp": 1,
+          "phase": "Fight",
+          "summary": "Give a unit’s melee attacks Lance.",
+          "when": "Either Fight phase, when one of your units is selected to fight.",
+          "target": "That friendly Adeptus Astartes unit.",
+          "effect": "The unit’s melee attacks gain Lance for the applicable fight."
+        },
+        {
+          "name": "Adaptive Strategy",
+          "cp": 1,
+          "phase": "Command",
+          "summary": "Activate a Combat Doctrine for a chosen unit.",
+          "when": "Your Command phase.",
+          "target": "One friendly Adeptus Astartes unit.",
+          "effect": "Choose one Combat Doctrine. It becomes active for that unit until the start of your next Command phase."
+        },
+        {
+          "name": "Storm of Devastation",
+          "cp": 1,
+          "phase": "Shooting",
+          "summary": "Give a unit’s ranged attacks Ignores Cover.",
+          "when": "Your Shooting phase, when a friendly unit is selected to shoot.",
+          "target": "That friendly Adeptus Astartes unit.",
+          "effect": "The unit’s ranged attacks gain Ignores Cover for the applicable shooting."
+        },
+        {
+          "name": "Responsive Tactics",
+          "cp": 1,
+          "phase": "Movement",
+          "summary": "Move an unengaged Infantry or Mounted unit when an enemy approaches.",
+          "when": "Opponent’s Movement phase, after an enemy unit ends a move within 8 inches of an eligible unit.",
+          "target": "A friendly, unengaged Adeptus Astartes Infantry or Mounted unit within 8 inches of that enemy unit.",
+          "effect": "That unit can make a Normal move of up to D6 inches."
+        }
+      ]
+    },
+    {
+      "name": "Medusa's Wrath",
+      "dp": 2,
+      "disposition": "Purge the Foe",
+      "rules": [
+        {
+          "name": "Medusa's Wrath — detachment rule",
+          "category": "Medusa's Wrath",
+          "timing": "",
+          "summary": "When an eligible Adeptus Astartes unit shoots or fights, it can re-roll one hit, wound, or damage roll.",
+          "details": "While the unit is within 6 inches of Cannok Var or Iron Father Feirros, it can instead re-roll one of each roll type. Check Iron Hands chapter restrictions."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Methodical Brutality",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Boost a unit’s attacks.",
+          "when": "When an eligible unit shoots or fights.",
+          "target": "One friendly Adeptus Astartes unit.",
+          "effect": "Its attacks gain Sustained Hits 1. If it is a Vehicle, it also gains +1 to wound."
+        },
+        {
+          "name": "Spirits of Iron",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Protect against mortal wounds.",
+          "when": "When an eligible unit is attacked.",
+          "target": "One friendly Adeptus Astartes unit.",
+          "effect": "The unit has Feel No Pain 5+ against mortal wounds for the rest of the phase."
+        },
+        {
+          "name": "Ancient Fury",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Empower a Dreadnought until your next Command phase.",
+          "when": "When an eligible Dreadnought acts or is targeted.",
+          "target": "One friendly Dreadnought unit.",
+          "effect": "Gain +1 to hit and +1 to Toughness, Move, Leadership and Objective Control until your next Command phase."
+        },
+        {
+          "name": "Unbowed Conviction",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Ignore penalties when damaged.",
+          "when": "When an eligible unit below Starting Strength shoots or fights.",
+          "target": "One friendly Adeptus Astartes unit below Starting Strength.",
+          "effect": "Ignore modifiers to its skills, Hit rolls and Wound rolls until your next Command phase."
+        }
+      ]
+    },
+    {
+      "name": "Ironclad Champions",
+      "dp": 1,
+      "disposition": "Priority Assets",
+      "rules": [
+        {
+          "name": "Enduring Vengeance",
+          "category": "Ironclad Champions",
+          "timing": "",
+          "summary": "Your Dreadnought units can re-roll Hit rolls of 1.",
+          "details": "This is the Ironclad Champions detachment rule."
+        }
+      ],
+      "stratagems": [
+        {
+          "name": "Adamantine Terror",
+          "cp": 1,
+          "phase": "Fight",
+          "summary": "Force Battle-shock tests against engaged enemies.",
+          "when": "At the start of either Fight phase.",
+          "target": "One friendly Dreadnought unit.",
+          "effect": "Enemy units engaged with it take a Battle-shock test with a -1 modifier."
+        },
+        {
+          "name": "Mercy Is Weakness",
+          "cp": 1,
+          "phase": "Shooting / Fight",
+          "summary": "Give a Dreadnought Lethal Hits or Sustained Hits 1.",
+          "when": "When the Dreadnought is selected to shoot or fight.",
+          "target": "One friendly Dreadnought unit.",
+          "effect": "Choose Lethal Hits or Sustained Hits 1 for the applicable attacks."
+        },
+        {
+          "name": "Unstoppable Advance",
+          "cp": 1,
+          "phase": "Movement / Charge",
+          "summary": "Give a moving or charging Dreadnought Mobile.",
+          "when": "When an eligible Dreadnought moves or declares a charge.",
+          "target": "One friendly Dreadnought unit.",
+          "effect": "The unit gains Mobile for the applicable move or charge."
+        }
+      ]
+    }
   ]
 }
